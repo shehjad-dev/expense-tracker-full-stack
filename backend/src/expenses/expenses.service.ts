@@ -14,7 +14,7 @@ import { Model, FilterQuery, SortOrder, Connection } from 'mongoose';
 import { UpdateExpenseDto } from './dto/update-expense.dto';
 import { Category } from 'src/categories/schemas/category.schema';
 
-type PaginatedMetaData = {
+export type PaginatedMetaData = {
   totalExpenses: number;
   currentPage: number;
   totalPages: number;
@@ -22,7 +22,7 @@ type PaginatedMetaData = {
   prevPage: string | null;
 };
 
-interface TransformedExpense {
+export interface TransformedExpense {
   _id: string;
   name: string;
   amount: number;
